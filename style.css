@@ -1,0 +1,689 @@
+:root {
+    --primary-pink: #e91e63;
+    --soft-pink: #f8bbd9;
+    --white: #ffffff;
+    --light-gray: #f5f5f5;
+    --border-pink: #f06292;
+    --text-dark: #4a4a4a;
+    --success-pink: #c2185b;
+    --gray: #757575;
+    --light-border: #e0e0e0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--soft-pink);
+    color: var(--text-dark);
+}
+
+header {
+    background: linear-gradient(135deg, var(--primary-pink), var(--border-pink));
+    color: var(--white);
+    text-align: center;
+    padding: 2rem;
+}
+
+#loginPage {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--soft-pink);
+}
+
+#loginPage h2 {
+    margin-bottom: 5%;
+    margin-top: 1%;
+    font-size: 80px;
+    color: var(--primary-pink);
+    
+}
+
+.login-section {
+    margin: 1%;
+    margin-top: 0%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0 1rem;
+}
+
+.input-group label {
+    margin-bottom: 0.5rem;
+    text-align: left;
+    color: var(--text-dark);
+}
+
+.input-group input, .input-group select {
+    padding: 0.5rem;
+    width: 200px;
+    margin-bottom: 0.5rem;
+    border: 1px solid var(--light-border);
+    border-radius: 4px;
+}
+
+#loginMessage {
+    color: var(--success-pink);
+    margin-top: 0.5rem;
+    width: 100%;
+    text-align: center;
+}
+
+button {
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, var(--primary-pink), var(--border-pink));
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+button:hover {
+    background: linear-gradient(135deg, var(--success-pink), var(--primary-pink));
+}
+
+button:disabled {
+    background: linear-gradient(135deg, #ad1457, #880e4f);
+    cursor: not-allowed;
+}
+
+.back-btn {
+    background: linear-gradient(135deg, var(--gray), #424242);
+    margin-bottom: 1rem;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+.back-btn:hover {
+    background: linear-gradient(135deg, var(--primary-pink), var(--success-pink));
+}
+
+#welcomePage {
+    text-align: center;
+    padding: 2rem;
+    height: fit-content;
+    background-color: var(--white);
+}
+
+.logo {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-pink);
+}
+
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: var(--white);
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(233, 30, 99, 0.1);
+    border: 1px solid var(--light-border);
+}
+
+.progress-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--border-pink);
+}
+
+.step {
+    padding: 0.5rem;
+    color: var(--gray);
+}
+
+.step.active {
+    color: var(--primary-pink);
+    font-weight: bold;
+}
+
+.step-content {
+    display: none;
+}
+
+.step-content.active {
+    display: block;
+}
+
+.hidden {
+    display: none;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+input, select {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+    border: 1px solid var(--light-border);
+    border-radius: 4px;
+}
+
+#priceRange {
+    width: 100%;
+}
+
+#priceRangeValue {
+    font-weight: bold;
+    color: var(--primary-pink);
+}
+
+#flightList div {
+    border: 1px solid var(--border-pink);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: var(--light-gray);
+    border-radius: 5px;
+}
+
+#flightList h4 {
+    color: var(--primary-pink);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.flight-result button {
+    background: linear-gradient(135deg, var(--primary-pink), var(--border-pink));
+    padding: 0.5rem 1rem;
+    border-radius: 3px;
+}
+
+.flight-result button:hover:not(:disabled) {
+    background: linear-gradient(135deg, var(--success-pink), var(--primary-pink));
+}
+
+/* Discount form styling - Updated for checkbox alignment */
+.discount-form-group {
+    margin-bottom: 1.5rem;
+}
+
+#discountForms label {
+    display: flex;
+    align-items: flex-start;
+    cursor: pointer;
+    line-height: 1.4;
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+#discountForms input[type="radio"] {
+    margin-top: 0.2rem;
+    margin-right: 10px;
+    flex-shrink: 0;
+    width: 1.2em;
+    height: 1.2em;
+    accent-color: var(--primary-pink) !important;
+}
+
+#discountForms input[type="text"] {
+    margin-top: 0.5rem;
+    box-sizing: border-box;
+}
+
+/* Ensure proper spacing for discount sections */
+#discountForms .discount-section {
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+#discountForms .student-section {
+    border: 1px solid var(--primary-pink);
+    background: #fce4ec;
+}
+
+#discountForms .pwd-section {
+    border: 1px solid var(--border-pink);
+    background: #f3e5f5;
+}
+
+#discountForms .senior-section {
+    border: 1px solid var(--success-pink);
+    background: #fff3e0;
+}
+
+#discountForms .none-section {
+    border: 1px solid var(--gray);
+    background: var(--light-gray);
+}
+
+/* ID input field styling */
+#discountForms input[type="text"][id*="Id"] {
+    border-radius: 4px;
+    padding: 0.5rem;
+    font-size: 0.9rem;
+    display: none;
+}
+
+#discountForms input[type="text"][id*="studentId"] {
+    border-color: var(--primary-pink);
+}
+
+#discountForms input[type="text"][id*="pwdId"] {
+    border-color: var(--border-pink);
+}
+
+#discountForms input[type="text"][id*="seniorId"] {
+    border-color: var(--success-pink);
+}
+
+/* Small text alignment */
+#discountForms small {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.8rem;
+    color: var(--gray);
+}
+
+/* Warning box styling */
+#discountForms .warning-box {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    background: linear-gradient(135deg, #fce4ec, var(--soft-pink));
+    border-radius: 5px;
+    border-left: 4px solid var(--primary-pink);
+}
+
+#discountForms .warning-box strong {
+    color: var(--primary-pink);
+}
+
+#passengerForms .form-group, #discountForms .discount-form-group {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid var(--light-border);
+    border-radius: 5px;
+    background-color: var(--light-gray);
+}
+
+/* Receipt Page Styles */
+.receipt-container {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(233, 30, 99, 0.1);
+    margin-bottom: 2rem;
+}
+
+.receipt-header {
+    text-align: center;
+    background: linear-gradient(135deg, var(--primary-pink), var(--border-pink));
+    color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.receipt-header h2 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.receipt-section {
+    margin: 2rem 0;
+}
+
+.receipt-section h3 {
+    color: var(--primary-pink);
+    border-bottom: 2px solid var(--primary-pink);
+    padding-bottom: 0.5rem;
+}
+
+.ticket {
+    background: var(--light-gray);
+    border: 2px solid var(--border-pink);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 2px 4px rgba(233, 30, 99, 0.05);
+}
+
+.payment-breakdown {
+    background: var(--light-gray);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-pink);
+}
+
+.receipt-footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 2px dashed var(--border-pink);
+}
+
+.receipt-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.print-btn {
+    background: linear-gradient(135deg, var(--success-pink), var(--primary-pink));
+}
+
+.print-btn:hover {
+    background: linear-gradient(135deg, var(--primary-pink), var(--success-pink));
+}
+
+.download-btn {
+    background: linear-gradient(135deg, var(--border-pink), var(--primary-pink));
+}
+
+.download-btn:hover {
+    background: linear-gradient(135deg, var(--primary-pink), var(--border-pink));
+}
+
+.new-booking-btn {
+    background: linear-gradient(135deg, var(--gray), #424242);
+}
+
+.new-booking-btn:hover {
+    background: linear-gradient(135deg, var(--primary-pink), var(--success-pink));
+}
+
+/* Print Styles */
+@media print {
+    .back-btn, .receipt-actions { display: none !important; }
+    .container { box-shadow: none; margin: 0; border: none; }
+    .progress-bar { display: none; }
+    body { background: var(--white); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        margin: 1rem;
+        padding: 1rem;
+    }
+    
+    .progress-bar {
+        flex-direction: column;
+    }
+    
+    .login-section {
+        flex-direction: column;
+    }
+    
+    .input-group input {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .receipt-actions {
+        flex-direction: column;
+    }
+    
+    /* Responsive alignment for discount forms on mobile */
+    #discountForms {
+        padding: 0 1rem;
+    }
+    
+    #discountForms label {
+        flex-direction: row;
+        align-items: flex-start;
+        text-align: left;
+    }
+    
+    #discountForms input[type="radio"] {
+        margin-right: 10px;
+        margin-bottom: 0;
+        align-self: flex-start;
+    }
+    
+    #discountForms .grid-container {
+        grid-template-columns: 1fr !important;
+        gap: 0.5rem;
+    }
+    
+    /* Ensure ID inputs are full width on mobile */
+    #discountForms input[type="text"][id*="Id"] {
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+}
+
+/* Grid container responsive behavior */
+@media (max-width: 600px) {
+    #discountForms .grid-container {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Enhanced discount label and checkbox alignment - PERFECT ALIGNMENT */
+.discount-label {
+    display: flex !important;
+    align-items: flex-start !important;
+    cursor: pointer !important;
+    line-height: 1.4 !important;
+    margin-bottom: 0.5rem !important;
+    font-weight: bold !important;
+    color: var(--text-dark) !important;
+}
+
+.discount-text {
+    margin-left: 8px !important;
+    flex: 1 !important;
+    font-size: 1rem !important;
+    vertical-align: top !important;
+    padding-top: 0.05rem !important;
+}
+
+.discount-section input[type="radio"] {
+    margin-top: 0.1rem !important;
+    margin-right: 8px !important;
+    flex-shrink: 0 !important;
+    width: 1.3em !important;
+    height: 1.3em !important;
+    accent-color: var(--primary-pink) !important;
+    transform: scale(1.1) !important;
+}
+
+.discount-section input[type="radio"]:checked {
+    background-color: var(--primary-pink) !important;
+    border-color: var(--primary-pink) !important;
+}
+
+/* ID field container styling */
+.id-field-container {
+    margin-top: 0.75rem !important;
+    padding-top: 0.5rem !important;
+    border-top: 1px solid var(--light-border) !important;
+    transition: all 0.3s ease !important;
+}
+
+.id-input {
+    width: 100% !important;
+    padding: 0.5rem !important;
+    border-radius: 4px !important;
+    border: 2px solid var(--light-border) !important;
+    font-size: 0.9rem !important;
+    box-sizing: border-box !important;
+    transition: border-color 0.3s ease !important;
+    display: block !important;
+    margin-bottom: 0.25rem !important;
+}
+
+.id-input:focus {
+    outline: none !important;
+    border-color: var(--primary-pink) !important;
+    box-shadow: 0 0 0 2px rgba(233, 30, 99, 0.25) !important;
+}
+
+.student-id-input {
+    border-color: var(--primary-pink) !important;
+    background-color: #fce4ec !important;
+}
+
+.student-id-input:focus {
+    border-color: var(--primary-pink) !important;
+    box-shadow: 0 0 0 2px rgba(233, 30, 99, 0.25) !important;
+}
+
+.pwd-id-input {
+    border-color: var(--border-pink) !important;
+    background-color: #f3e5f5 !important;
+}
+
+.pwd-id-input:focus {
+    border-color: var(--border-pink) !important;
+    box-shadow: 0 0 0 2px rgba(246, 98, 146, 0.25) !important;
+}
+
+.senior-id-input {
+    border-color: var(--success-pink) !important;
+    background-color: #fff3e0 !important;
+}
+
+.senior-id-input:focus {
+    border-color: var(--success-pink) !important;
+    box-shadow: 0 0 0 2px rgba(194, 24, 91, 0.25) !important;
+}
+
+.id-help {
+    display: block !important;
+    margin-top: 0.25rem !important;
+    font-size: 0.8rem !important;
+    font-style: italic !important;
+    opacity: 0.8 !important;
+    line-height: 1.3 !important;
+    color: var(--gray) !important;
+}
+
+.student-section .id-help {
+    color: var(--primary-pink) !important;
+}
+
+.pwd-section .id-help {
+    color: var(--border-pink) !important;
+}
+
+.senior-section .id-help {
+    color: var(--success-pink) !important;
+}
+
+.none-section .id-help {
+    color: var(--gray) !important;
+}
+
+/* Override existing discount form styles for better alignment */
+#discountForms label {
+    display: flex !important;
+    align-items: flex-start !important;
+    flex-wrap: nowrap !important;
+}
+
+#discountForms input[type="radio"] {
+    margin-top: 0.1rem !important;
+    margin-right: 8px !important;
+    flex-shrink: 0 !important;
+    width: 1.3em !important;
+    height: 1.3em !important;
+    accent-color: var(--primary-pink) !important;
+}
+
+/* Ensure proper spacing and alignment in discount sections */
+.discount-section {
+    padding: 1rem !important;
+    border-radius: 8px !important;
+    position: relative !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.discount-section label {
+    margin-bottom: 0 !important;
+    padding: 0.25rem 0 !important;
+}
+
+.grid-container {
+    gap: 1rem !important;
+    margin-bottom: 1rem !important;
+}
+
+/* Warning box enhancement */
+.warning-box {
+    margin-top: 1rem !important;
+    padding: 0.8rem !important;
+    background: linear-gradient(135deg, #fce4ec, var(--soft-pink)) !important;
+    border-radius: 5px !important;
+    border-left: 4px solid var(--primary-pink) !important;
+    font-size: 0.9rem !important;
+}
+
+/* Mobile responsiveness for perfect alignment */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr !important;
+        gap: 0.75rem !important;
+    }
+    
+    .discount-label {
+        align-items: flex-start !important;
+        padding: 0.5rem 0 !important;
+    }
+    
+    .discount-section input[type="radio"] {
+        margin-top: 0.1rem !important;
+        margin-right: 10px !important;
+        margin-bottom: 0 !important;
+    }
+    
+    .discount-text {
+        font-size: 1rem !important;
+        line-height: 1.4 !important;
+    }
+    
+    .id-input {
+        font-size: 1rem !important;
+        padding: 0.75rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .discount-section {
+        padding: 0.75rem !important;
+    }
+    
+    #discountForms input[type="radio"] {
+        width: 1.2em !important;
+        height: 1.2em !important;
+    }
+}
+
+/* Ensure checkboxes stay aligned even with emojis */
+.discount-text {
+    vertical-align: top !important;
+    padding-top: 0.05rem !important;
+}
+
+/* Hover effects for better UX */
+.discount-label:hover {
+    background-color: rgba(233, 30, 99, 0.05) !important;
+    border-radius: 4px !important;
+    padding: 0.25rem !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.discount-section input[type="radio"]:hover {
+    transform: scale(1.2) !important;
+}
